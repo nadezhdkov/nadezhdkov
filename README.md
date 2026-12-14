@@ -72,5 +72,5 @@ kbd></div>
 #
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadezhdkov&layout=compact&theme=dark" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadezhdkov&layout=donut&theme=tokyonight" />
 </div>
