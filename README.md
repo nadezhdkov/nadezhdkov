@@ -31,7 +31,7 @@ Directory: /home/rickmviana/          Shell: /usr/bin/zsh
        -*+++=====+***++==========:                       ---------------
       =*++++========------------:                        Role: Software Engineer
      =*+++++=====-                     ...               Specialization: Server-side & Cloud
-   .+*+++++=-===:                    .=+++=:             Languages: Go, Java, Kotlin
+   .+*+++++=-===:                    .=+++=:             Languages: Go, Java, Kotlin, Rust, Python, TypeScript
   :++++=====-==:                     -*****+             Tools: Docker, K8S, AWS
  :++========-=.                      .=+**+.             Hobbies: program & gym
 .+==========-.                          .                Learning:
