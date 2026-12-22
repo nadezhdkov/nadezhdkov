@@ -1,6 +1,5 @@
 <p align="center">
-    <a href="https://github.com/nadezhdkov" target
-="_blank"><img alt="GitHub" src="https://img.shields.io/badge/%40nadezhdkov-181717?style=flat-square&logo=GitHub&logoColor=white">
+    <a href="https://github.com/nadezhdkov" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/%40nadezhdkov-181717?style=flat-square&logo=GitHub&logoColor=white"></a>
 </p>
   <p align="center">
   <b>Software Engineer</b> @ <b>Compass.uol</b>
@@ -25,21 +24,28 @@ Directory: /home/rickmviana/          Shell: /usr/bin/zsh
   - Building with Bukkit & BungeeCord
   - Shipping closed-source Java libraries
 
-             ...-:::::-...                 nade@linuxmint
-          .-MMMMMMMMMMMMMMM-.              ---------------
-      .-MMMM`..-:::::::-..`MMMM-.          Role: Software Engineer 
-    .:MMMM.:MMMMMMMMMMMMMMM:.MMMM:.        Specialization: Server-side & Cloud 
-   -MMM-M---MMMMMMMMMMMMMMMMMMM.MMM-       Languages: Go, Java, Kotlin
- `:MMM:MM`  :MMMM:....::-...-MMMM:MMM:`    Tools: Docker, K8S, AWS 
- :MMM:MMM`  :MM:`  ``    ``  `:MMM:MMM:    Hobbies: program & gym 
-.MMM.MMMM`  :MM.  -MM.  .MM-  `MMMM.MMM.   Learning: 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:     - Distributed Systems 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM:MMM:     - Interpreters & Compilers 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:     - Rust! 
-.MMM.MMMM`  :MM:--:MM:--:MM:  `MMMM.MMM.     - English & Chineses 
- :MMM:MMM-  `-MMMMMMMMMMMM-`  -MMM-MMM:    Reading:  
-  :MMM:MMM:`                `:MMM:MMM:     - Design Patterns: Elements of Reusable Object-Oriented Software
-   .MMM.MMMM:--------------:MMMM.MMM.      - System Design Interview 
+           .-------------------------:
+          .+=========================.
+         :++===++==================-       :++-
+        :*++====+++++=============-        .==:          nade@cachyos
+       -*+++=====+***++==========:                       ---------------
+      =*++++========------------:                        Role: Software Engineer
+     =*+++++=====-                     ...               Specialization: Server-side & Cloud
+   .+*+++++=-===:                    .=+++=:             Languages: Go, Java, Kotlin
+  :++++=====-==:                     -*****+             Tools: Docker, K8S, AWS
+ :++========-=.                      .=+**+.             Hobbies: program & gym
+.+==========-.                          .                Learning:
+ :+++++++====-                                .--==-.      - Distributed Systems
+  :++==========.                             :+++++++:     - Interpreters & Compilers
+   .-===========.                            =*****+*+     - Rust!
+    .-===========:                           .+*****+:     - English & Chinese
+      -=======++++:::::::::::::::::::::::::-:  .---:     Reading:
+       :======++++====+++******************=.              - Design Patterns: Elements of Reusable
+        :=====+++==========++++++++++++++*-                  Object-Oriented Software
+         .====++==============++++++++++*-                 - System Design Interview
+          .===+==================+++++++:
+           .-=======================+++:
+             ..........................
 ```
 
 <br>
@@ -55,7 +61,7 @@ root@localhost # cat contact.txt
    : nadezhda@contact - Reach me!
 ┌──────────────────────────────────────────┐
    Email    :: - 
-   GitHub   :: github.com/nadezhkov
+   GitHub   :: github.com/nadezhdkov
    LinkedIn :: www.linkedin.com/in/rickmviana
    Discord  :: rui.ke
    Website  :: -
@@ -66,11 +72,18 @@ root@localhost # cat contact.txt
 
 <br>
 <br>
-<div align="center"> <kbd> <br> ⚙️ Most used languages <br> </
-kbd></div>
+<p align="center">
+    <kbd> <br> ⚙️ Languages & Technologies <br> </kbd>
+</p>
 
 #
 
+<p align="center">
+  <img alt="Languages: Java, Kotlin, Go, Rust, Python, TypeScript, JavaScript, Dart" src="https://skillicons.dev/icons?theme=dark&i=java,kotlin,go,rust,python,ts,js,dart" />
+  <br><br>
+  <img alt="Technologies: Spring, Angular, Vue, Docker, Kubernetes, AWS, Terraform, GitHub Actions" src="https://skillicons.dev/icons?theme=dark&i=spring,angular,vue,docker,kubernetes,aws,terraform,githubactions" />
+</p>
+
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadezhdkov&layout=donut&theme=tokyonight" />
+  <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadezhdkov&layout=donut&theme=tokyonight" />
 </div>
