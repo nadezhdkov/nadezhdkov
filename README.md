@@ -16,8 +16,8 @@
 
 ```console
 root@localhost # cat me.txt
-Login: Nade                           Name: N. Romanov
-Directory: /home/nadezhda/            Shell: /usr/bin/zsh
+Login: rick                           Name: M. Viana
+Directory: /home/rickmviana/          Shell: /usr/bin/zsh
   - Focused on server-side development, cloud,
     CI/CD, and IaC with Terraform & OpenTofu
   - Mastering Go, Rust and Angular
@@ -55,9 +55,9 @@ root@localhost # cat contact.txt
    : nadezhda@contact - Reach me!
 ┌──────────────────────────────────────────┐
    Email    :: - 
-   GitHub   :: github.com/nadezhdnov
-   LinkedIn :: - 
-   Discord  :: nadezh.da
+   GitHub   :: github.com/nadezhkov
+   LinkedIn :: www.linkedin.com/in/rickmviana
+   Discord  :: rui.ke
    Website  :: -
    WhatsApp :: - 
 └──────────────────────────────────────────┘
